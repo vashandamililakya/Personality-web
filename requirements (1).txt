@@ -1,0 +1,8 @@
+# Persona Backend — Python dependencies
+# Install: pip install -r requirements.txt
+
+flask>=3.0.0           # Web framework
+flask-cors>=4.0.0      # Allow browser requests (CORS)
+scikit-learn>=1.4.0    # TF-IDF + Logistic Regression + LinearSVC
+numpy>=1.26.0          # Array operations
+gunicorn>=21.0.0       # Production server (optional)
